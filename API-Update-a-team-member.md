@@ -36,9 +36,9 @@ Member ID is part of the URL
 
 
 
-**Curl Command** - curl -X PUT \\\\
-  http://localhost:8888/api/v1/team/member/1/ \\\\
-  -H 'content-type: application/json' \\\\
+**Curl Command** - curl -X PUT \\\
+  http://localhost:8888/api/v1/team/member/1/ \\\
+  -H 'content-type: application/json' \\\
   -d '{
         "email": "steph_curry@gmail.com",
         "phone_number": "9867554310"
