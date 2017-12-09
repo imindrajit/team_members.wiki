@@ -1,4 +1,4 @@
-##Get All Team Members
+***Get All Team Members***
 
 **URL**: /api/v1/team/members <br />
 **Method**: GET <br />
@@ -43,8 +43,9 @@
 **Sample Response** - {"message": "", "result": [{"phone_number": "9876543210", "first_name": "Stephen", "last_name": "Curry", "role": "admin", "email": "steph.curry@gmail.com", "unique_id": 1}, {"phone_number": "8876543210", "first_name": "Bill", "last_name": "Gates", "role": "admin", "email": "bill.gates@gmail.com", "unique_id": 2}]}
 
 
-
-##Get Team Members with filters (Example filter user by first name as Stephen)
+<br />
+<br />
+***Get Team Members with filters (Example filter user by first name as Stephen)***
 
 **URL**: /api/v1/team/members?first_name=Stephen <br />
 **Method**: GET <br />
