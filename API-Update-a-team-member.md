@@ -42,6 +42,6 @@ Member ID is part of the URL
   -d '{
         "email": "steph_curry@gmail.com",
         "phone_number": "9867554310"
-}'<br />
+}'
 
 **Sample Response** - {"message": "", "result": [{"phone_number": "9867554310", "first_name": "Stephen", "last_name": "Curry", "role": "admin", "email": "steph_curry@gmail.com", "unique_id": 1}]}
