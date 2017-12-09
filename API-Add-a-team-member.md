@@ -37,15 +37,15 @@
 
 
 
-**Curl Command** - curl -X POST \ <br />
-  http://localhost:8888/api/v1/team/member \ <br />
-  -H 'content-type: application/json' \ <br />
-  -d '{ <br />
-        "first_name": "Stephen", <br />
-        "last_name": "Curry", <br />
-        "email": "steph.curry@gmail.com", <br />
-        "phone_number": "9876543210", <br />
-        "role": "admin" <br />
+**Curl Command** - curl -X POST \\\
+  http://localhost:8888/api/v1/team/member \\\
+  -H 'content-type: application/json' \\\
+  -d '{ 
+        "first_name": "Stephen", 
+        "last_name": "Curry", 
+        "email": "steph.curry@gmail.com", 
+        "phone_number": "9876543210", 
+        "role": "admin" 
 }' <br />
 
 **Sample Response** - {"message": "", "result": [{"phone_number": "9876543210", "first_name": "Stephen", "last_name": "Curry", "role": "admin", "email": "steph.curry@gmail.com", "unique_id": 1}]}
