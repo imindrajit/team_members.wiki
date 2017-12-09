@@ -22,5 +22,5 @@ Member ID is part of the URL. Also, this is soft delete. is_active column is set
 
 
 **Curl Command** - curl -X DELETE \\\
-  http://localhost:8888/api/v1/team/member/1/ 
+  http://localhost:8888/api/v1/team/member/1/ <br />
 **Sample Response** - {"message": "", "result": {}}
