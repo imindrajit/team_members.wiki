@@ -45,6 +45,7 @@
 
 <br />
 <br />
+
 ***Get Team Members with filters (Example filter user by first name as Stephen)***
 
 **URL**: /api/v1/team/members?first_name=Stephen <br />
