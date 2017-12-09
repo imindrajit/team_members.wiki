@@ -11,7 +11,7 @@
 	"role": "admin"<br />
 }<br />
 
-**RESPONSE HTTP STATUS CODE** - 200 <br />
+**SUCCESS RESPONSE HTTP STATUS CODE** - 200 <br />
 **SAMPLE SUCCESS JSON RESPONSE**: <br />
 {<br />
     "message": "",<br />
@@ -25,6 +25,14 @@
             "unique_id": 1<br />
         }<br />
     ]<br />
+}<br />
+
+
+**FAILURE RESPONSE HTTP STATUS CODE** - 400/500 <br />
+**SAMPLE FAILURE JSON RESPONSE**: <br />
+{<br />
+"message": Error Message<br />
+"result: {}<br />
 }<br />
 
 
