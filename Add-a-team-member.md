@@ -1,8 +1,8 @@
-# Add team Member
+# Add team Member <br />
 
-URL: /api/v1/team/member
-Method: POST
-Description: API end point for adding a team member
+**URL**: /api/v1/team/member <br />
+**Method**: POST <br />
+**Description**: API end point for adding a team member <br />
 
 SAMPLE REQUEST BODY:
 {
