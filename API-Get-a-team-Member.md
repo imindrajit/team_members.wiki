@@ -31,5 +31,5 @@ Member ID is part of the URL
 
 
 **Curl Command** - curl -X GET \\\
-  http://localhost:8888/api/v1/team/member/1/ 
+  http://localhost:8888/api/v1/team/member/1/ <br />
 **Sample Response** - {"message": "", "result": [{"phone_number": "9867554310", "first_name": "Stephen", "last_name": "Curry", "role": "admin", "email": "steph_curry@gmail.com", "unique_id": 1}]}
