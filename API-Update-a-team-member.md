@@ -36,12 +36,12 @@ Member ID is part of the URL
 
 
 
-**Curl Command** - curl -X PUT \<br />
-  http://localhost:8888/api/v1/team/member/1/ \<br />
-  -H 'content-type: application/json' \<br />
-  -d '{<br />
-        "email": "steph_curry@gmail.com",<br />
-        "phone_number": "9867554310"<br />
+**Curl Command** - curl -X PUT \
+  http://localhost:8888/api/v1/team/member/1/ \
+  -H 'content-type: application/json' \
+  -d '{
+        "email": "steph_curry@gmail.com",
+        "phone_number": "9867554310"
 }'<br />
 
 **Sample Response** - {"message": "", "result": [{"phone_number": "9867554310", "first_name": "Stephen", "last_name": "Curry", "role": "admin", "email": "steph_curry@gmail.com", "unique_id": 1}]}
